@@ -1,0 +1,13 @@
+{
+  "name": "techworld-js-docker-demo-app-master",
+  "version": "1.0.0",
+  "description": "This demo app shows a simple user profile app set up using  - index.html with pure js and css styles - nodejs backend with express module - mongodb for data storage",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
